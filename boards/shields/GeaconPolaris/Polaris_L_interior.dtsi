@@ -106,7 +106,8 @@
         input-processors = <&zip_xy_transform
                             (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
                            <&zip_xy_scaler 1 6>,
-                           <&zip_scroll_scaler 1 40>,
+                           <&zip_scroll_transform (INPUT_TRANSFORM_Y_INVERT)>,
+						<&zip_scroll_scaler 3 80>,
                            <&iqs_dynamic_xy_scaler>,
                            <&iqs_dynamic_scroll_scaler>;
 
@@ -115,7 +116,8 @@
             input-processors = <&zip_xy_transform
                                 (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
                                <&zip_xy_scaler 1 12>,
-                               <&zip_scroll_scaler 1 60>,
+                               <&zip_scroll_transform (INPUT_TRANSFORM_Y_INVERT)>,
+							<&zip_scroll_scaler 1 40>,
                                <&iqs_dynamic_xy_scaler>,
                                <&iqs_dynamic_scroll_scaler>;
         };
