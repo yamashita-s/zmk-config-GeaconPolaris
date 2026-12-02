@@ -42,6 +42,12 @@ include:
     snippet: IQS zmk-usb-logging cdc-debug-boot
     artifact-name: Polaris_R_MODULE_IQS
 
+# Foot Pedal
+  - board: xiao_ble//zmk
+    shield: Polaris_FOOT rgbled_adapter
+    snippet: zmk-usb-logging cdc-debug-boot
+    artifact-name: Polaris_FOOT
+
 # Settings Reset
   - board: xiao_ble//zmk
     shield: settings_reset

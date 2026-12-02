@@ -3,3 +3,6 @@ config SHIELD_Polaris_R_Base
 
 config SHIELD_Polaris_L_Base
     def_bool $(shields_list_contains,Polaris_L_Base)
+
+config SHIELD_Polaris_FOOT
+    def_bool $(shields_list_contains,Polaris_FOOT)
