@@ -35,7 +35,3 @@ if SHIELD_Polaris_L_Base
     endif # LVGL
 endif
 
-if SHIELD_Polaris_FOOT
-    config ZMK_KEYBOARD_NAME
-        default "GeaconPolaris_FOOT"
-endif
