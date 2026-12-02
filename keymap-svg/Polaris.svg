@@ -1,4 +1,4 @@
-<svg width="983" height="2734.234" viewBox="0 0 983 2734.234" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
+<svg width="983" height="2916.234" viewBox="0 0 983 2916.234" class="physical-layout" xmlns="http://www.w3.org/2000/svg">
 <style>
 svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: #f8faf7; color: #1d2520; }
 .key rect { fill: #ffffff; stroke: #8a958d; stroke-width: 1.25; }
@@ -24,7 +24,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <title>Polaris</title>
 <g class="layer layer-default_layer" transform="translate(0 0)">
 <text class="title" x="30" y="10">Def</text>
-<text class="subtitle" x="30" y="28">56 bindings</text>
+<text class="subtitle" x="30" y="28">59 bindings</text>
 <g class="module module-analog-stick modulepos-0" transform="translate(212 246.605) rotate(0 -182 -234)">
 <rect x="0" y="0" width="52" height="52" rx="10" ry="10"/>
 <text class="module-label" x="26" y="20">Analog Stick</text>
@@ -275,10 +275,22 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
 <text class="tap" x="26" y="13">MO SSNIPE</text>
 </g>
+<g class="key keypos-56 " transform="translate(394 324.605) rotate(0 -364 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">MO FUNC</text>
 </g>
-<g class="layer layer-function_layer" transform="translate(0 396.605)">
+<g class="key keypos-57 " transform="translate(459 324.605) rotate(0 -429 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">MO NUM</text>
+</g>
+<g class="key keypos-58 " transform="translate(524 324.605) rotate(0 -494 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">MO SNIPE</text>
+</g>
+</g>
+<g class="layer layer-function_layer" transform="translate(0 422.605)">
 <text class="title" x="30" y="10">Fnc</text>
-<text class="subtitle" x="30" y="28">56 bindings</text>
+<text class="subtitle" x="30" y="28">59 bindings</text>
 <g class="module module-analog-stick modulepos-0" transform="translate(212 246.605) rotate(0 -182 -234)">
 <rect x="0" y="0" width="52" height="52" rx="10" ry="10"/>
 <text class="module-label" x="26" y="20">Analog Stick</text>
@@ -518,10 +530,22 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
 <text class="tap" x="26" y="13">TRANS</text>
 </g>
+<g class="key keypos-56 transparent" transform="translate(394 324.605) rotate(0 -364 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
 </g>
-<g class="layer layer-num_layer" transform="translate(0 793.21)">
+<g class="key keypos-57 transparent" transform="translate(459 324.605) rotate(0 -429 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-58 transparent" transform="translate(524 324.605) rotate(0 -494 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+</g>
+<g class="layer layer-num_layer" transform="translate(0 845.21)">
 <text class="title" x="30" y="10">Num</text>
-<text class="subtitle" x="30" y="28">56 bindings</text>
+<text class="subtitle" x="30" y="28">59 bindings</text>
 <g class="module module-analog-stick modulepos-0" transform="translate(212 246.605) rotate(0 -182 -234)">
 <rect x="0" y="0" width="52" height="52" rx="10" ry="10"/>
 <text class="module-label" x="26" y="20">Analog Stick</text>
@@ -762,10 +786,22 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
 <text class="tap" x="26" y="13">TRANS</text>
 </g>
+<g class="key keypos-56 transparent" transform="translate(394 324.605) rotate(0 -364 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
 </g>
-<g class="layer layer-snipe_layer" transform="translate(0 1189.814)">
+<g class="key keypos-57 transparent" transform="translate(459 324.605) rotate(0 -429 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-58 transparent" transform="translate(524 324.605) rotate(0 -494 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+</g>
+<g class="layer layer-snipe_layer" transform="translate(0 1267.814)">
 <text class="title" x="30" y="10">Snipe</text>
-<text class="subtitle" x="30" y="28">56 bindings</text>
+<text class="subtitle" x="30" y="28">59 bindings</text>
 <g class="module module-analog-stick modulepos-0" transform="translate(212 246.605) rotate(0 -182 -234)">
 <rect x="0" y="0" width="52" height="52" rx="10" ry="10"/>
 <text class="module-label" x="26" y="20">Analog Stick</text>
@@ -1005,10 +1041,22 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
 <text class="tap" x="26" y="13">TRANS</text>
 </g>
+<g class="key keypos-56 transparent" transform="translate(394 324.605) rotate(0 -364 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
 </g>
-<g class="layer layer-bt_layer" transform="translate(0 1586.419)">
+<g class="key keypos-57 transparent" transform="translate(459 324.605) rotate(0 -429 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-58 transparent" transform="translate(524 324.605) rotate(0 -494 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+</g>
+<g class="layer layer-bt_layer" transform="translate(0 1690.419)">
 <text class="title" x="30" y="10">BT</text>
-<text class="subtitle" x="30" y="28">56 bindings</text>
+<text class="subtitle" x="30" y="28">59 bindings</text>
 <g class="module module-analog-stick modulepos-0" transform="translate(212 246.605) rotate(0 -182 -234)">
 <rect x="0" y="0" width="52" height="52" rx="10" ry="10"/>
 <text class="module-label" x="26" y="20">Analog Stick</text>
@@ -1255,10 +1303,22 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
 <text class="tap" x="26" y="13">TRANS</text>
 </g>
+<g class="key keypos-56 transparent" transform="translate(394 324.605) rotate(0 -364 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
 </g>
-<g class="layer layer-scroll_layer" transform="translate(0 1983.024)">
+<g class="key keypos-57 transparent" transform="translate(459 324.605) rotate(0 -429 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-58 transparent" transform="translate(524 324.605) rotate(0 -494 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+</g>
+<g class="layer layer-scroll_layer" transform="translate(0 2113.024)">
 <text class="title" x="30" y="10">SCROLL</text>
-<text class="subtitle" x="30" y="28">56 bindings</text>
+<text class="subtitle" x="30" y="28">59 bindings</text>
 <g class="module module-analog-stick modulepos-0" transform="translate(212 246.605) rotate(0 -182 -234)">
 <rect x="0" y="0" width="52" height="52" rx="10" ry="10"/>
 <text class="module-label" x="26" y="20">Analog Stick</text>
@@ -1498,10 +1558,22 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
 <text class="tap" x="26" y="13">TRANS</text>
 </g>
+<g class="key keypos-56 transparent" transform="translate(394 324.605) rotate(0 -364 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
 </g>
-<g class="layer layer-SSNIPE_layer" transform="translate(0 2379.629)">
+<g class="key keypos-57 transparent" transform="translate(459 324.605) rotate(0 -429 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-58 transparent" transform="translate(524 324.605) rotate(0 -494 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+</g>
+<g class="layer layer-SSNIPE_layer" transform="translate(0 2535.629)">
 <text class="title" x="30" y="10">SSNIPE</text>
-<text class="subtitle" x="30" y="28">56 bindings</text>
+<text class="subtitle" x="30" y="28">59 bindings</text>
 <g class="module module-analog-stick modulepos-0" transform="translate(212 246.605) rotate(0 -182 -234)">
 <rect x="0" y="0" width="52" height="52" rx="10" ry="10"/>
 <text class="module-label" x="26" y="20">Analog Stick</text>
@@ -1738,6 +1810,18 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 <text class="tap" x="26" y="13">TRANS</text>
 </g>
 <g class="key keypos-55 transparent" transform="translate(82 272.605) rotate(0 -52 -260)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-56 transparent" transform="translate(394 324.605) rotate(0 -364 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-57 transparent" transform="translate(459 324.605) rotate(0 -429 -312)">
+<rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
+<text class="tap" x="26" y="13">TRANS</text>
+</g>
+<g class="key keypos-58 transparent" transform="translate(524 324.605) rotate(0 -494 -312)">
 <rect x="0" y="0" width="52" height="26" rx="6" ry="6"/>
 <text class="tap" x="26" y="13">TRANS</text>
 </g>
