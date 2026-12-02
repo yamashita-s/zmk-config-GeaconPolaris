@@ -92,7 +92,7 @@
 &mo SCROLL    &mo SSNIPE
             >;
 
-            sensor-bindings = <&rsr_msch>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         function_layer {
