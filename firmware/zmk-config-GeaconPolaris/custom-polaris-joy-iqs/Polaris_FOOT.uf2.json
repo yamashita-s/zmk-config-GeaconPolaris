@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris_FOOT.uf2",
-    "sha256": "8011f3b1900e84a07a5522bd7523335ba1700cdf5cb11ff8cf23b85f58fa0470"
+    "sha256": "63aad16a12e2c874acee89907d6c4c19e8cd811946c33af28065e726a6307808"
   },
   "generated": {
-    ".config": "9baab2799db8a128cdff44fc56b56eb86a312b72c085bacdc31a232e1b6da148",
+    ".config": "8e4a1c46de25e15e22784a5d639e0e9671908530bad3f77cd61b9e9d52e00c47",
     "zephyr.dts": "999b38516d336b7918669d16340261d2ca07d284ee1fbc0284cd1b07250febe2"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "c554113b8f8879295d4ecccca4c95d74f287e82b",
+      "commit": "336089fed92b9f5c82eb3ea0c06414da87160275",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,7 +503,7 @@
       "untracked": {}
     }
   },
-  "run_id": "46994856998",
+  "run_id": "46999483528",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_FOOT",
