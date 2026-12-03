@@ -52,7 +52,7 @@
         processor-label = "ScrL";
         type = <INPUT_EV_REL>;
         track-remainders;
-        scale-divisor = <1>;
+        scale-divisor = <100>;
         #input-processor-cells = <0>;
     };
 };
