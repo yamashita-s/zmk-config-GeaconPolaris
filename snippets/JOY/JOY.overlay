@@ -41,10 +41,11 @@
     };
 
     analog_input_listener {
-        status = "disabled";
+        status = "okay";
         compatible = "zmk,input-listener";
         device = <&anin0>;
-        input-processors = <&scroll_runtime_input_processor_l>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP)>,
+                           <&scroll_runtime_input_processor_l>;
     };
 
     scroll_runtime_input_processor_l: scroll_runtime_input_processor_l {
@@ -75,5 +76,4 @@
 &scroll_runtime_input_processor_l {
     x-codes = <INPUT_REL_X>;
     y-codes = <INPUT_REL_Y>;
-    xy-to-scroll-enabled;
 };
