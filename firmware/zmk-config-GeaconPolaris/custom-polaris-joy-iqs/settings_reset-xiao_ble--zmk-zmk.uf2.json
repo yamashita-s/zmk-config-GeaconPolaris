@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "8ab55a1219c670d55486f4f1ab44c4de2072112f",
+      "commit": "40434508c075076a7ce59605ceb76ea479d4c327",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,7 +503,7 @@
       "untracked": {}
     }
   },
-  "run_id": "47769359104",
+  "run_id": "47781094772",
   "schema": 1,
   "target": {
     "board": "xiao_ble//zmk",
