@@ -11,7 +11,7 @@
         x-ch {
             label = "X Axis";
             io-channels = ANALOG_X_CHANNEL;
-            mv-mid = <395>;
+            mv-mid = <675>;
             mv-min-max = <300>;
             mv-deadzone = <88>;
             scale-multiplier = <1>;
