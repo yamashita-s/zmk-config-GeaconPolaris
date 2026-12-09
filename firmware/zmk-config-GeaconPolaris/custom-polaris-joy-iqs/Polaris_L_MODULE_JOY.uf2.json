@@ -1,11 +1,11 @@
 {
   "artifact": {
     "name": "Polaris_L_MODULE_JOY.uf2",
-    "sha256": "7df7870aafba2c4ea5f78533befd0cb97da1aa005400d06cb569e4e25b48267b"
+    "sha256": "91fb6277e926d28d134088d7fd46d95fa2242198d7f545311402004eabc36bd0"
   },
   "generated": {
-    ".config": "ffb5906a4f77016948b4fda3bac4772d69e5113de9ee308faf3ecc3f4370a0f1",
-    "zephyr.dts": "3b7d67832174f22cba84c55ec27781e42d7dec57da81e125d1a43e815cc7ec80"
+    ".config": "f66dfa8619491abd13eba9696d16bd216aaa3a3383d659f88bb60cd58c9bc6e0",
+    "zephyr.dts": "0f5b927af82ccfe1d36ba7b162910ac46c3e123d3b65a8ce7c5600b2b1c558ab"
   },
   "inputs": {
     "dependencies": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "a42c31799c1775b75a94aacd5df4e86101e690eb",
+      "commit": "f893169ef6d690ec438159f1dbc1281259d58d18",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,12 +503,12 @@
       "untracked": {}
     }
   },
-  "run_id": "47978017117",
+  "run_id": "48241351400",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_L_MODULE_JOY",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_L_Base rgbled_adapter nice_oled",
-    "snippet": "JOY battery-voltage-divider-oversampling studio-rpc-usb-uart cdc-boot"
+    "snippet": "JOY battery-voltage-divider-oversampling studio-rpc-usb-uart zmk-usb-logging cdc-boot"
   }
 }
