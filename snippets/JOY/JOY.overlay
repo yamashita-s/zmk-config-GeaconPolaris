@@ -41,7 +41,7 @@
     };
 
     analog_input_listener {
-        status = "okay";
+        status = "disabled";
         compatible = "zmk,input-listener";
         device = <&anin0>;
         input-processors = <&scroll_runtime_input_processor_l>;

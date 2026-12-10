@@ -93,7 +93,7 @@
 &mo FUNC      &mo NUM      &mo SNIPE
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            sensor-bindings = <&rsr_mscv>;
         };
 
         function_layer {
@@ -108,7 +108,7 @@
 &trans        &trans        &trans
             >;
 
-            sensor-bindings = <&rsr_mscv>;
+            sensor-bindings = <&rsr_vol>;
         };
 
         num_layer {
