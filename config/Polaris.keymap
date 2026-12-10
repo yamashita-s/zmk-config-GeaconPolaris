@@ -90,10 +90,10 @@
 &mt LCTL ESC  &kp LGUI  &kp LALT             &lt NUM SPACE  &lt FUNC SPACE          &lt FUNC SPACE  &lt NUM RALT  &lt NUM RCTL  &kp LEFT  &kp DOWN  &kp RIGHT
 &none &none &none &none &none &mkp MB1 &mkp MB3 &mkp MB2
 &mo SCROLL    &mo SSNIPE
-&mo FUNC      &mo NUM      &mo SNIPE
+&tog FUNC     &tog NUM      &tog SNIPE
             >;
 
-            sensor-bindings = <&rsr_mscv>;
+            sensor-bindings = <&inc_dec_msc SCRL_RIGHT SCRL_LEFT>;
         };
 
         function_layer {
