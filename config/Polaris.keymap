@@ -33,6 +33,13 @@
             ccw-binding = <&kp C_VOL_DN>;
         };
 
+        sr_mscv: sr_mscv {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
+            bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
+            tap-ms = <20>;
+        };
+
         // mouse scroll
         rsr_msch: rsr_msch {
 			compatible = "zmk,behavior-runtime-sensor-rotate";
@@ -93,7 +100,7 @@
 &tog FUNC     &tog NUM      &tog SNIPE
             >;
 
-            sensor-bindings = <&inc_dec_msc SCRL_RIGHT SCRL_LEFT>;
+            sensor-bindings = <&sr_mscv>;
         };
 
         function_layer {
