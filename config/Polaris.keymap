@@ -36,6 +36,13 @@
         sr_mscv: sr_mscv {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
+            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
+            tap-ms = <20>;
+        };
+
+        sr_msch2: sr_msch2 {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
             tap-ms = <20>;
         };
@@ -115,7 +122,7 @@
 &trans        &trans        &trans
             >;
 
-            sensor-bindings = <&rsr_vol>;
+            sensor-bindings = <&sr_msch2>;
         };
 
         num_layer {
