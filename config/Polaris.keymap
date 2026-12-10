@@ -4,6 +4,7 @@
 #include <behaviors/runtime_macro.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 80
 #include <dt-bindings/zmk/pointing.h>
 #include "layout_shift.dtsi"
 
@@ -36,8 +37,8 @@
         sr_mscv: sr_mscv {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
-            tap-ms = <20>;
+            bindings = <&msc SCRL_LEFT>, <&msc SCRL_RIGHT>;
+            tap-ms = <100>;
         };
 
         sr_msch2: sr_msch2 {
@@ -122,7 +123,7 @@
 &trans        &trans        &trans
             >;
 
-            sensor-bindings = <&sr_msch2>;
+            sensor-bindings = <&rsr_vol>;
         };
 
         num_layer {
